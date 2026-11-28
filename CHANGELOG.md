@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## v0.5.1
+
+Fixes 1
+
+### Fixes
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/flipbook-labs/deploy-storybook/main/.changes/assets/kind-setup-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/flipbook-labs/deploy-storybook/main/.changes/assets/kind-setup-light.svg" /><img src="https://raw.githubusercontent.com/flipbook-labs/deploy-storybook/main/.changes/assets/kind-setup-light.png" alt="Setup" height="18" align="texttop" /></picture> Let one job run the action more than once with the same `cli-version`. ([#38](https://github.com/flipbook-labs/deploy-storybook/pull/38))
+
 ## v0.5.0
 
 Features 2 · Changes 1 · Internal 2
