@@ -105,10 +105,20 @@ runs:
       shell: bash
       env:
         CLI_VERSION: ${{ inputs.cli-version }}
+      # A job can run this action more than once, such as to deploy one
+      # storybook to two places. Rokit refuses to add a tool it already has, so
+      # later runs keep the flipbook-cli an earlier run added when the version
+      # matches. A different version still fails, because `rokit add --force`
+      # would install it but leave the earlier version as the one that runs.
       run: |
         set -euo pipefail
-        rokit trust "flipbook-labs/flipbook-cli"
-        rokit add --global "flipbook-labs/flipbook-cli@$CLI_VERSION"
+        spec="flipbook-labs/flipbook-cli@$CLI_VERSION"
+        if grep -qxF "flipbook-cli = \"$spec\"" "$HOME/.rokit/rokit.toml" 2>/dev/null; then
+          echo "flipbook-cli $CLI_VERSION is already installed."
+        else
+          rokit trust "flipbook-labs/flipbook-cli"
+          rokit add --global "$spec"
+        fi
 
     - name: Deploy
       shell: bash
