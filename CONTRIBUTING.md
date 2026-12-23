@@ -9,7 +9,7 @@ rokit install
 lute pkg install --vendor
 ```
 
-`rokit install` puts `lute`, `luau-lsp`, `stylua`, and `selene` on your PATH. `lute pkg install --vendor` copies the dev dependencies into `.lpm/`, including the shared agent-skills library that [AGENTS.md](AGENTS.md) routes agents to.
+`rokit install` puts `lute`, `luau-lsp`, and `stylua` on your PATH. `lute pkg install --vendor` copies the dev dependencies into `.lpm/`, including the shared agent-skills library that [AGENTS.md](AGENTS.md) routes agents to.
 
 ## Changes
 
