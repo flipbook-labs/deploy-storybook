@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## v0.5.2
+
+Dependencies 1
+
+### Dependencies
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/flipbook-labs/deploy-storybook/main/.changes/assets/kind-packages-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/flipbook-labs/deploy-storybook/main/.changes/assets/kind-packages-light.svg" /><img src="https://raw.githubusercontent.com/flipbook-labs/deploy-storybook/main/.changes/assets/kind-packages-light.png" alt="Packages" height="18" align="texttop" /></picture> Upgrade Luau tooling, AgentSkills, Changewrite, and setup-rokit pins, and drop Selene. ([#40](https://github.com/flipbook-labs/deploy-storybook/pull/40))
+
 ## v0.5.1
 
 Fixes 1
